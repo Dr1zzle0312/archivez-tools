@@ -1,7 +1,7 @@
 /* ✦ARCHIVEz 静态分享站数据：改这里即可替换全部内容 */
 window.ARCHIVEZ_DATA={
   brand:'✦ARCHIVEz',
-  tagline:'我的小工具与插件',
+  tagline:'小工具与插件',
   categories:['小工具','插件','说明'],
   bgTitles:{
     '首页':['HOME','首页'],

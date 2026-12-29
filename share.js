@@ -55,7 +55,7 @@
   function aboutHtml(){
     return '<div class="about-panel">'+
       '<div class="about-card"><div class="card-title">关于这个站</div><div class="card-title-italic">ABOUT</div>'+
-      '<p>这里收集了我用 AI 做的两个 Windows 小工具，以及 GitHub 上的两个浏览器 / 播放器插件。'+
+      '<p>AI 制作的Windows 小工具，以及 GitHub 上的两个浏览器 / 播放器插件。'+
       '『小工具』可以直接下载 exe；『插件』点击跳转到仓库查看安装说明与源码。</p></div>'+
       '<div class="about-card"><div class="card-title">来源与说明</div><div class="card-title-italic">SOURCE &amp; NOTE</div>'+
       '<p>插件作者：<a href="https://github.com/Dr1zzle0312" target="_blank" rel="noopener">github.com/Dr1zzle0312</a>。'+
