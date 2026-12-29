@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>✦ARCHIVEz — 我的小工具与插件</title>
+<meta name="description" content="分享两个 AI 生成的小工具与两个 GitHub 插件">
+<link rel="stylesheet" href="style.css?v=1">
+</head>
+<body>
+<div class="bg-layer"><div class="bg-img"></div><div class="bg-scrim"></div></div>
+
+<div class="bg-title-block">
+  <div class="bg-title" id="bgEn">HOME</div>
+  <div class="bg-title-italic" id="bgZh">首页</div>
+</div>
+
+<nav class="nav" id="nav"></nav>
+
+<header class="head">
+  <h1 class="main-title" id="mainTitle">✦ARCHIVEz</h1>
+  <div class="main-title-italic" id="mainSub">我的小工具与插件</div>
+</header>
+
+<div class="toolbar" id="toolbar">
+  <div class="share-tag" id="shareTag">SHARE · 2026</div>
+  <div class="tool-pill">
+    <button class="tool-italic" id="btnSearch">搜索</button>
+    <span class="tool-sep">·</span>
+    <button class="tool-italic" id="btnSort">排列方式</button>
+  </div>
+  <div class="pop search-pop" id="searchPop" style="display:none">
+    <input id="searchInput" type="search" placeholder="输入名称或标签…" autocomplete="off">
+  </div>
+  <div class="pop sort-pop" id="sortPop" style="display:none">
+    <button data-sort="default" class="active">默认顺序</button>
+    <button data-sort="name">名称</button>
+    <button data-sort="category">分类</button>
+  </div>
+</div>
+
+<main class="container" id="container"></main>
+
+<div class="greeting">
+  <div class="greeting-main" id="greetMain">晚上好</div>
+  <div class="greeting-italic" id="greetSub">欢迎回来</div>
+</div>
+
+<div class="toast" id="toast"></div>
+<script src="data.js?v=1"></script>
+<script src="share.js?v=1"></script>
+</body>
+</html>
